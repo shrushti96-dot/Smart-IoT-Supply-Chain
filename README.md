@@ -45,6 +45,10 @@ This prototype models the five-stage custody lifecycle (*Farm Packing → In Tra
 
 ## System Architecture & Custody Workflow
 
+<div align="center">
+  <img src="assets/architecture.png" alt="Smart IoT Supply Chain Architecture" width="100%" />
+</div>
+
 ```mermaid
 flowchart LR
     UI["Streamlit Prototype Dashboard<br/>(app.py)"] --> Roles["Role-Based Access Engine<br/>(src/ledger.py)"]
@@ -87,6 +91,7 @@ Smart-IoT-Supply-Chain/
 ├── app.py                              # Interactive Streamlit prototype & simulator UI
 ├── requirements.txt                    # Python dependencies
 ├── .gitignore
+├── .github/workflows/ci.yml            # Automated unit test CI
 ├── LICENSE                             # MIT License
 ├── src/
 │   ├── __init__.py
@@ -94,8 +99,7 @@ Smart-IoT-Supply-Chain/
 │   ├── qr_utils.py                     # SVG identification matrix & Code-39 barcode renderer
 │   └── simulator.py                    # Simulated cold-chain telemetry & demo seed data
 ├── docs/
-│   ├── pbl_report.pdf                  # Original academic PBL design report
-│   └── project_presentation.pptx       # Original team architecture slides
+│   └── project_presentation.pptx       # Sanitized team architecture slides (enrollment IDs removed)
 ├── assets/                             # Project banner & verified dashboard screenshot
 └── tests/
     └── test_supply_chain.py            # Lifecycle, tamper & hash-chain verification tests
