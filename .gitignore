@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+
+# Local SQLite DB & Env
+*.db
+*.sqlite
+.env
+.pytest_cache/
+.streamlit/*
+!.streamlit/config.toml
+
+# OS
+.DS_Store
+Thumbs.db
